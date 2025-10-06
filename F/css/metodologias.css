@@ -1,0 +1,88 @@
+/* General */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fdf7ed; /* fondo crema claro */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Separación del main para no tapar el navbar */
+main {
+  padding: 100px 3rem 2rem 3rem; /* top, derecha, bottom, izquierda */
+  max-width: 1000px; /* ancho máximo para centrar */
+  margin: 0 auto; /* centra horizontalmente */
+  text-align: left; /* texto alineado a la izquierda */
+}
+
+/* Secciones */
+h1,
+h2,
+h3,
+h4 {
+  color: #1e3a8a;
+  margin-top: 1.5rem;
+  text-align: center; /* títulos centrados */
+}
+
+h1 {
+  font-size: 2.2rem;
+  border-bottom: 2px solid #e8dcc4;
+  padding-bottom: 0.3rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-top: 2rem;
+}
+
+h3 {
+  font-size: 1.4rem;
+  margin-top: 1.5rem;
+}
+
+h4 {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+/* Listas */
+ul,
+ol {
+  margin-left: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Imágenes */
+img {
+  max-width: 100%;
+  height: auto;
+  margin: 1rem 0;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Contenedores de contenido sin tarjeta */
+.container,
+.modelo_v,
+.modelo_cascada,
+.modelo_iterativo {
+  padding: 0; /* ya no queremos tarjetas, todo fluye */
+  margin-bottom: 2rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #f5e9d3;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Efecto scroll suave para los enlaces internos */
+html {
+  scroll-behavior: smooth;
+}

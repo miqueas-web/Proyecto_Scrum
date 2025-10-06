@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comparador de Metodologías</title>
+    <link rel="stylesheet" href="../F/css/funcionalidades.css" />
+    <link rel="stylesheet" href="../F/css/navbar.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="gestion_calidad.html">Gestión de la Calidad</a></li>
+          <li><a href="procesos.html">Procesos de Desarrollo</a></li>
+
+          <li>
+            <a href="Metodologias.html">Metodologías &#x25BC;</a>
+            <!-- Flecha para indicar dropdown -->
+            <ul>
+              <li><a href="#metodologias">Metodologías Tradicionales</a></li>
+              <li><a href="#modelo_iterativo">Metodologías Ágiles</a></li>
+              <li><a href="#sdlc">Ciclo de Desarrollo</a></li>
+            </ul>
+          </li>
+
+          <li><a href="recursos.html">Recursos y Aprendizaje</a></li>
+          <li><a href="nosotros.html">Sobre Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="funcionalidades.html">Extras</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="encuesta">
+        <h1>Encuesta de Preferencias Metodológicas</h1>
+        <p>
+          Responde las siguientes preguntas para obtener una recomendación de
+          metodología:
+        </p>
+
+        <form id="metodologiaForm">
+          <div class="form-box">
+            <label for="tipoProyecto">Tipo de proyecto:</label>
+            <select id="tipoProyecto" required>
+              <option value="">--Selecciona--</option>
+              <option value="web">Web</option>
+              <option value="movil">Móvil</option>
+              <option value="desktop">Desktop</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+
+          <div class="form-box">
+            <label for="tamanoEquipo">Tamaño del equipo:</label>
+            <select id="tamanoEquipo" required>
+              <option value="">--Selecciona--</option>
+              <option value="pequeno">1-5 personas</option>
+              <option value="mediano">6-10 personas</option>
+              <option value="grande">Más de 10 personas</option>
+            </select>
+          </div>
+
+          <div class="form-box">
+            <label for="experiencia">Experiencia previa del equipo:</label>
+            <select id="experiencia" required>
+              <option value="">--Selecciona--</option>
+              <option value="baja">Baja</option>
+              <option value="media">Media</option>
+              <option value="alta">Alta</option>
+            </select>
+          </div>
+
+          <div class="form-box">
+            <label for="plazo">Plazo disponible:</label>
+            <select id="plazo" required>
+              <option value="">--Selecciona--</option>
+              <option value="corto">Corto (menos de 1 mes)</option>
+              <option value="medio">Medio (1-3 meses)</option>
+              <option value="largo">Largo (más de 3 meses)</option>
+            </select>
+          </div>
+
+          <button type="submit">Obtener recomendación</button>
+        </form>
+
+        <div id="resultadoEncuesta" class="resultado"></div>
+      </section>
+
+      <section>
+        <h1>Comparador de Metodologías</h1>
+        <p>Selecciona las dos metodologías que quieras comparar:</p>
+
+        <div class="selector-container">
+          <div class="select-box">
+            <label for="metodo1">Metodología 1:</label>
+            <select id="metodo1">
+              <option value="">--Selecciona--</option>
+              <option value="Cascada">Modelo en Cascada</option>
+              <option value="Incremental">
+                Modelo Incremental / Prototipos
+              </option>
+              <option value="Espiral">Modelo en Espiral</option>
+              <option value="Agiles">Metodologías Ágiles (Scrum / XP)</option>
+              <option value="DevOps">DevOps</option>
+            </select>
+          </div>
+
+          <div class="select-box">
+            <label for="metodo2">Metodología 2:</label>
+            <select id="metodo2">
+              <option value="">--Selecciona--</option>
+              <option value="Cascada">Modelo en Cascada</option>
+              <option value="Incremental">
+                Modelo Incremental / Prototipos
+              </option>
+              <option value="Espiral">Modelo en Espiral</option>
+              <option value="Agiles">Metodologías Ágiles (Scrum / XP)</option>
+              <option value="DevOps">DevOps</option>
+            </select>
+          </div>
+
+          <button id="btnComparar">Comparar</button>
+        </div>
+
+        <div id="tablaComparativa"></div>
+      </section>
+    </main>
+
+    <script src="../F/js/funcionalidades.js"></script>
+    <script src="../F/js/encuesta.js"></script>
+  </body>
+</html>

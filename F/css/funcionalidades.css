@@ -1,0 +1,141 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fdf7ed;
+  color: #333;
+  line-height: 1.6;
+  padding-top: 100px;
+}
+
+main {
+  padding: 2rem 3rem;
+  text-align: center;
+}
+
+h1 {
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  border-bottom: 2px solid #e8dcc4;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+.selector-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.select-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+select {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: #1e3a8a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  transition: 0.3s;
+  align-self: center;
+}
+
+button:hover {
+  background-color: #163071;
+}
+
+#tablaComparativa {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 0.7rem;
+  text-align: left;
+}
+
+th {
+  background-color: #f5e9d3;
+  color: #1e3a8a;
+  text-align: center;
+}
+
+td:first-child {
+  font-weight: 600;
+  background-color: #f7f0de;
+}
+
+tr:nth-child(even) td {
+  background-color: #fcf6e8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+/* Encuesta de Preferencias Metodológicas */
+#encuesta {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+#encuesta .form-box {
+  margin: 0.8rem 0;
+}
+
+#encuesta select {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+#encuesta button {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: #1e3a8a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+#encuesta button:hover {
+  background-color: #163071;
+}
+
+#resultadoEncuesta {
+  display: none; /* Oculto por defecto */
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  background-color: #f5e9d3;
+  color: #1e3a8a;
+  font-weight: 600;
+  text-align: center;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}

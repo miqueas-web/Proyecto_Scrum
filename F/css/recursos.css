@@ -1,0 +1,118 @@
+/* General */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fdf7ed; /* fondo crema claro */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Separación del main */
+main {
+  padding: 50px 3rem 2rem 3rem; /* top, derecha, bottom, izquierda */
+  max-width: 1000px; /* ancho máximo para centrar */
+  margin: 0 auto; /* centra horizontalmente */
+  text-align: left;
+}
+
+/* Secciones */
+h1,
+h2,
+h3,
+h4 {
+  color: #1e3a8a;
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.2rem;
+  border-bottom: 2px solid #e8dcc4;
+  padding-bottom: 0.3rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-top: 2rem;
+}
+
+h3 {
+  font-size: 1.4rem;
+  margin-top: 1.5rem;
+}
+
+h4 {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+/* Listas */
+ul,
+ol {
+  margin-left: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Glosario */
+ol li strong {
+  color: #1e3a8a;
+}
+
+/* Preguntas frecuentes */
+ol li {
+  margin-bottom: 1.2rem;
+}
+
+/* Enlaces */
+a {
+  color: #1e3a8a;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Ejercicios y casos prácticos */
+ul li ul {
+  margin-left: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+ul li ul li {
+  margin-bottom: 0.5rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #f5e9d3;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #555;
+  border-top: 1px solid #e8dcc4;
+}
+
+/* Efecto scroll suave para los enlaces internos */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  main {
+    padding: 50px 1.5rem 2rem 1.5rem;
+  }
+
+  ul,
+  ol {
+    margin-left: 1rem;
+  }
+
+  ul li ul,
+  ol li ul {
+    margin-left: 1rem;
+  }
+}

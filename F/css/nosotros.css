@@ -1,0 +1,115 @@
+/* General */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fdf7ed; /* fondo crema claro */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Separación del main para no tapar el navbar */
+main {
+  padding: 100px 2rem 2rem 2rem; /* espacio arriba por el navbar */
+  max-width: 900px; /* contenido centrado, pero no demasiado estrecho */
+  margin: 0 auto;
+}
+
+/* Secciones y títulos */
+h1,
+h2,
+h3,
+h4 {
+  color: #1e3a8a;
+  margin-top: 1.5rem;
+  text-align: center; /* títulos centrados */
+}
+
+h1 {
+  font-size: 2rem;
+  border-bottom: 2px solid #e8dcc4;
+  padding-bottom: 0.3rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-top: 2rem;
+}
+
+h3 {
+  font-size: 1.3rem;
+  margin-top: 1.5rem;
+}
+
+h4 {
+  font-size: 1.1rem;
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+/* Párrafos */
+p {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* Listas */
+ul,
+ol {
+  margin-left: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Formulario */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  background-color: #fff8f0;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+  font-weight: 500;
+}
+
+form input,
+form textarea {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+form button {
+  width: 120px;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #1e3a8a;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+form button:hover {
+  background-color: #3349b0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #f5e9d3;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Efecto scroll suave para los enlaces internos */
+html {
+  scroll-behavior: smooth;
+}

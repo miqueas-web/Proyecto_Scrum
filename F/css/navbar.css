@@ -1,0 +1,69 @@
+/* Header y navbar fijo */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #f5e9d3;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+header nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem 1rem;
+}
+
+header nav ul li {
+  position: relative;
+  margin: 0 1rem;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  padding: 0.5rem 0.3rem;
+  transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+  color: #1e3a8a;
+}
+
+/* Submenú desplegable */
+header nav ul li ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #f5e9d3;
+  list-style: none;
+  padding: 0.5rem 0;
+  margin: 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  min-width: 220px;
+  border-radius: 4px;
+}
+
+header nav ul li:hover ul {
+  display: block;
+}
+
+header nav ul li ul li {
+  margin: 0;
+}
+
+header nav ul li ul li a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: #333;
+}
+
+header nav ul li ul li a:hover {
+  background-color: #e8dcc4;
+}
