@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestion de calidad</title>
+    <link rel="stylesheet" href="../F/css/gestion_calidad.css">
+    <link rel="stylesheet" href="../F/css/navbar.css">
+    
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="gestion_calidad.html">Gestión de la Calidad</a></li>
+          <li>
+            <a href="Metodologias_detalle.html">Metodologias en detalle</a>
+          </li>
+
+          <li>
+            <a href="Metodologias.html">Metodologías &#x25BC;</a>
+            <!-- Flecha para indicar dropdown -->
+            <ul>
+              <li><a href="#metodologias">Metodologías Tradicionales</a></li>
+              <li><a href="#modelo_iterativo">Metodologías Ágiles</a></li>
+              <li><a href="#sdlc">Ciclo de Desarrollo</a></li>
+            </ul>
+          </li>
+
+          <li><a href="recursos.html">Recursos y Aprendizaje</a></li>
+          <li><a href="nosotros.html">Sobre Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="funcionalidades.html">Extras</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+    <section class="introduccion">
+      <h2>Fundamentos de la Calidad del Software</h2>
+      <p>
+        La calidad del software es un conjunto de características que determinan
+        en qué medida un producto de software cumple con los requisitos
+        explícitos e implícitos, satisface las necesidades del usuario y se
+        ajusta a normas o estándares establecidos. Su importancia radica en que
+        el software, al ser cada vez más crítico en la vida cotidiana y en las
+        organizaciones, debe funcionar de manera confiable, segura, eficiente y
+        mantenerse a lo largo del tiempo. La calidad no se limita solo a que el
+        programa funcione sin errores visibles, sino que implica también que sea
+        mantenible, portable, usable y cumpla con los objetivos de negocio.
+      </p>
+      <p>
+        La calidad del software se puede entender como el grado en que un
+        producto cumple con los requisitos especificados y las expectativas del
+        usuario. Esto incluye tanto aspectos técnicos como funcionales. Un
+        software de calidad debe ser correcto (funcionar sin errores), confiable
+        (mantener su funcionamiento bajo distintas condiciones), eficiente
+        (utilizar adecuadamente los recursos del sistema), seguro (proteger los
+        datos y evitar accesos no autorizados) y usable (fácil de entender y
+        utilizar).
+      </p>
+      <p>
+        Además, la calidad no solo se evalúa al final del proyecto, sino que
+        debe gestionarse desde las primeras etapas, como el análisis de
+        requerimientos, el diseño, la codificación, las pruebas y el
+        mantenimiento.
+      </p>
+
+      <h3>Métricas de calidad</h3>
+      <p>
+        Las métricas son herramientas cuantitativas que permiten medir distintos
+        atributos del software y su proceso de desarrollo. Ayudan a evaluar
+        objetivamente si se está alcanzando el nivel de calidad esperado. Por
+        ejemplo, se pueden medir:
+      </p>
+      <ul>
+        <li>El número de defectos encontrados en las pruebas.</li>
+        <li>La cantidad de líneas de código por módulo.</li>
+        <li>El tiempo medio entre fallos (confiabilidad).</li>
+        <li>El tiempo de respuesta del sistema (rendimiento).</li>
+        <li>El grado de satisfacción del usuario (usabilidad).</li>
+      </ul>
+      <p>
+        Estas métricas permiten detectar problemas, comparar versiones del
+        sistema y tomar decisiones basadas en datos reales, en lugar de
+        percepciones subjetivas.
+      </p>
+
+      <h3>Estándares de calidad (ISO 9126 e ISO 25000)</h3>
+      <p>
+        Para unificar los criterios de evaluación, existen normas
+        internacionales que definen modelos de calidad del software.
+      </p>
+      <p>
+        La ISO/IEC 9126 fue uno de los primeros estándares reconocidos a nivel
+        mundial. Establece un modelo basado en seis características principales:
+      </p>
+      <ol>
+        <li>
+          Funcionalidad: que el software cumpla con las funciones que promete.
+        </li>
+        <li>
+          Confiabilidad: que mantenga un desempeño estable bajo distintas
+          condiciones.
+        </li>
+        <li>Usabilidad: que sea fácil de aprender y usar.</li>
+        <li>Eficiencia: que use los recursos del sistema de manera óptima.</li>
+        <li>Mantenibilidad: que sea fácil de corregir, adaptar o mejorar.</li>
+        <li>
+          Portabilidad: que pueda ejecutarse en diferentes entornos sin grandes
+          cambios.
+        </li>
+      </ol>
+      <p>
+        Con el tiempo, la ISO/IEC 25000 (también llamada SQuaRE) reemplazó y
+        amplió a la 9126. Esta nueva norma ofrece una visión más moderna y
+        completa, dividiendo la calidad en dos grandes aspectos:
+      </p>
+      <ul>
+        <li>
+          <strong>Calidad del producto:</strong> se refiere a las
+          características internas y externas del software (como seguridad,
+          rendimiento, compatibilidad, mantenibilidad, etc.).
+        </li>
+        <li>
+          <strong>Calidad en uso:</strong> se enfoca en cómo el software cumple
+          su propósito en manos del usuario final (efectividad, eficiencia,
+          satisfacción y reducción de riesgos).
+        </li>
+      </ul>
+      <p>
+        Estas normas proporcionan un lenguaje común para desarrolladores,
+        testers y clientes, facilitando la evaluación y mejora continua del
+        software. Seguirlas ayuda a crear productos más confiables, eficientes y
+        alineados con las necesidades reales de quienes los utilizan.
+      </p>
+      <img src="../F/imagenes/Evo_Normas.png" alt="Evolucion ISO">
+    </section>
+
+    <section class="tecnicas">
+      <h2>Técnicas de Aseguramiento de la Calidad del Software</h2>
+      <p>
+        El Aseguramiento de la Calidad del Software (SQA, por sus siglas en
+        inglés) es un conjunto de actividades planificadas y sistemáticas que
+        tienen como objetivo garantizar que los procesos, productos y servicios
+        de software cumplan con los estándares de calidad establecidos. Su
+        propósito es prevenir errores durante el desarrollo y asegurar que el
+        resultado final satisfaga las necesidades y expectativas del usuario.
+      </p>
+      <p>
+        A diferencia del simple control de calidad —que se centra en detectar
+        defectos— el aseguramiento de la calidad busca evitar que esos defectos
+        ocurran, aplicando buenas prácticas, revisiones y pruebas desde las
+        primeras etapas del proyecto.
+      </p>
+
+      <h3>Tipos de pruebas de software</h3>
+      <p>
+        Las pruebas de software son una parte esencial del aseguramiento de la
+        calidad. Permiten verificar que el sistema funcione correctamente y que
+        los errores sean detectados antes de su entrega. Existen distintos tipos
+        de pruebas, cada uno con un objetivo particular:
+      </p>
+      <ol>
+        <li>
+          <strong>Pruebas funcionales:</strong>
+          Verifican que el software cumpla con las funciones especificadas en
+          los requisitos. Ejemplos: pruebas de caja negra, pruebas de regresión,
+          pruebas de integración funcional.
+        </li>
+        <li>
+          <strong>Pruebas no funcionales:</strong>
+          Evalúan aspectos de calidad relacionados con el rendimiento,
+          seguridad, usabilidad, portabilidad, entre otros. Ejemplos: pruebas de
+          carga, pruebas de seguridad, pruebas de accesibilidad, pruebas de
+          compatibilidad.
+        </li>
+        <li>
+          <strong>Pruebas estáticas:</strong>
+          Se realizan sin ejecutar el código. Incluyen revisiones, inspecciones
+          y análisis de documentación, ayudando a detectar errores en fases
+          tempranas.
+        </li>
+        <li>
+          <strong>Pruebas dinámicas:</strong>
+          Implican la ejecución del software para observar su comportamiento y
+          verificar si produce los resultados esperados.
+        </li>
+      </ol>
+
+      <h3>Niveles de pruebas de software</h3>
+      <p>
+        El proceso de pruebas se organiza por niveles, según la etapa del
+        desarrollo en la que se apliquen:
+      </p>
+      <ol>
+        <li>
+          <strong>Pruebas unitarias:</strong>
+          Son las más básicas. Evalúan el funcionamiento individual de pequeños
+          fragmentos del código (como funciones o módulos). Su objetivo es
+          detectar errores lo antes posible, generalmente realizadas por los
+          propios desarrolladores.
+        </li>
+        <li>
+          <strong>Pruebas de integración:</strong>
+          Verifican que los diferentes módulos o componentes del sistema
+          trabajen correctamente cuando se combinan. Buscan errores de
+          comunicación entre partes del software.
+        </li>
+        <li>
+          <strong>Pruebas del sistema:</strong>
+          Evalúan el sistema completo en un entorno que simula el real. Se
+          comprueba que el conjunto de funcionalidades cumpla con los requisitos
+          establecidos.
+        </li>
+        <li>
+          <strong>Pruebas de aceptación:</strong>
+          Son las pruebas finales realizadas por el cliente o usuario. Confirman
+          si el software cumple con las expectativas y requisitos acordados
+          antes de su entrega definitiva.
+        </li>
+      </ol>
+    </section>
+
+    <section class="herramientas">
+      <h2>Herramientas de Calidad del Software</h2>
+      <p>
+        En el ámbito del desarrollo de software, las herramientas de calidad son
+        fundamentales para garantizar que los productos sean confiables,
+        eficientes y cumplan con los requisitos definidos. Estas herramientas no
+        solo ayudan a detectar errores, sino también a prevenirlos, gestionarlos
+        y analizar el rendimiento del sistema durante todo su ciclo de vida.
+        Gracias a ellas, las organizaciones pueden automatizar tareas, mejorar
+        la comunicación entre equipos y tomar decisiones basadas en datos
+        reales.
+      </p>
+      <p>
+        Las herramientas de calidad se dividen en diferentes categorías según su
+        función, siendo las más comunes las de gestión de pruebas, seguimiento
+        de defectos y análisis de calidad.
+      </p>
+
+      <h3>Herramientas de gestión de pruebas</h3>
+      <p>
+        Estas herramientas permiten planificar, diseñar, ejecutar y documentar
+        pruebas de software de manera organizada y eficiente. Su objetivo es
+        asegurar que todas las funcionalidades del sistema sean evaluadas
+        correctamente y que se mantenga un registro completo de los resultados.
+      </p>
+      <p>
+        Entre sus funciones principales se incluyen la creación de casos de
+        prueba, la asignación de tareas a los testers, la gestión de versiones
+        del software y el registro de los resultados obtenidos.
+      </p>
+      <p>Algunas herramientas populares de este tipo son:</p>
+      <ul>
+        <li>
+          TestLink: una plataforma de código abierto para planificar y
+          documentar casos de prueba.
+        </li>
+        <li>
+          qTest y Zephyr: integradas con Jira, permiten gestionar pruebas de
+          manera colaborativa y automatizar la ejecución.
+        </li>
+        <li>
+          Selenium y JUnit: se utilizan para automatizar pruebas funcionales,
+          especialmente en entornos de desarrollo continuo.
+        </li>
+      </ul>
+      <p>
+        Gracias a estas herramientas, los equipos pueden ahorrar tiempo, mejorar
+        la trazabilidad de los errores y garantizar que cada versión del
+        software cumpla con los estándares de calidad establecidos.
+      </p>
+
+      <h3>Herramientas de seguimiento de defectos</h3>
+      <p>
+        Durante el desarrollo, es inevitable que aparezcan errores o “bugs”. Las
+        herramientas de seguimiento de defectos (también llamadas bug tracking
+        tools) permiten registrar, asignar, priorizar y monitorear los defectos
+        encontrados en el software.
+      </p>
+      <p>
+        Su propósito es garantizar que cada problema detectado sea correctamente
+        gestionado, desde su descubrimiento hasta su resolución.
+      </p>
+      <p>
+        Estas herramientas ofrecen tableros visuales, informes de estado y
+        notificaciones automáticas para que los equipos puedan coordinarse con
+        eficiencia.
+      </p>
+      <p>Ejemplos de herramientas de este tipo son:</p>
+      <ul>
+        <li>
+          Jira: una de las más utilizadas a nivel profesional; permite registrar
+          incidentes, asignar responsables y dar seguimiento al progreso de cada
+          tarea.
+        </li>
+        <li>
+          Bugzilla: una herramienta de código abierto que ofrece control
+          detallado sobre los defectos y su ciclo de vida.
+        </li>
+        <li>
+          MantisBT o Redmine: útiles para equipos medianos que buscan una
+          gestión simple pero completa de errores y proyectos.
+        </li>
+      </ul>
+      <p>
+        El uso de estas herramientas mejora la comunicación entre los miembros
+        del equipo y evita que los errores se pierdan o se repitan, aumentando
+        así la calidad final del producto.
+      </p>
+
+      <h3>Herramientas de análisis de calidad</h3>
+      <p>
+        Estas herramientas se utilizan para evaluar métricas, revisar el código
+        fuente y medir la calidad del software desde el punto de vista técnico.
+        Ayudan a identificar debilidades, detectar vulnerabilidades de
+        seguridad, medir la complejidad del código y controlar el cumplimiento
+        de estándares de programación.
+      </p>
+      <p>Entre las más conocidas se encuentran:</p>
+      <ul>
+        <li>
+          SonarQube: analiza el código fuente y genera reportes sobre errores,
+          duplicaciones, vulnerabilidades y cobertura de pruebas.
+        </li>
+        <li>
+          Fortify o Checkmarx: enfocadas en la seguridad del código, detectan
+          riesgos de ataques y malas prácticas.
+        </li>
+        <li>
+          Google Lighthouse: evalúa la calidad de aplicaciones web en términos
+          de rendimiento, accesibilidad y buenas prácticas.
+        </li>
+      </ul>
+    </section>
+    </main>
+  </body>
+</html>

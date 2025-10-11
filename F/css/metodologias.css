@@ -68,7 +68,7 @@ img {
 .modelo_v,
 .modelo_cascada,
 .modelo_iterativo {
-  padding: 0; /* ya no queremos tarjetas, todo fluye */
+  padding: 0; 
   margin-bottom: 2rem;
 }
 
@@ -82,7 +82,6 @@ footer {
   color: #555;
 }
 
-/* Efecto scroll suave para los enlaces internos */
 html {
   scroll-behavior: smooth;
 }
