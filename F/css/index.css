@@ -9,25 +9,15 @@ body {
 
 /* Contenido principal */
 main {
-  padding: 100px 3rem 2rem 3rem; /* espacio superior para no tapar el navbar */
-  max-width: 1000px;
+  padding: 100px 3rem 2rem 3rem;
+  max-width: 1200px; /* más ancho para que las tarjetas tengan espacio */
   margin: 0 auto;
   text-align: center; /* centra los textos */
 }
-/* Líneas divisorias antes de los títulos h2 y h3 */
-h2::before,
-h3::before {
-  content: "";
-  display: block;
-  width: 50rem;               /* ancho de la línea */
-  height: 3px;               /* grosor de la línea */
-  background-color: #e2d4b9; /* un tono más oscuro que el fondo */
-  margin: 0 auto 0.5rem auto; /* centrado y espacio debajo */
-  border-radius: 2px;        /* bordes ligeramente redondeados */
-}
 
 /* Títulos */
-h1, h2 {
+h1,
+h2 {
   color: #1e3a8a; /* azul oscuro */
   margin-top: 1.5rem;
 }
@@ -43,46 +33,69 @@ h2 {
   margin-top: 2rem;
 }
 
-/* Párrafos */
-p {
-  margin: 1rem auto;
-  max-width: 800px;
-  font-size: 1.05rem;
+.parent {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* dos columnas */
+  gap: 20px;
+  justify-content: center;
+  margin-top: 2rem;
 }
 
-/* Botones "Ver más" estilo amigable */
+.card {
+  background-color: #fff; /* fondo blanco */
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 500px; /* tarjetas más anchas */
+  margin: 0 auto;
+  text-align: left;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Mantener estilos de títulos y botones */
+h1,
+h2 {
+  color: #1e3a8a;
+}
+
+h1 {
+  font-size: 2.3rem;
+  border-bottom: 2px solid #e8dcc4;
+  padding-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-top: 1rem;
+}
+
 .btn {
   display: inline-block;
   margin-top: 1rem;
-  background-color: #1e3a8a; /* azul oscuro */
+  background-color: #1e3a8a;
   color: white;
   padding: 0.7rem 1.5rem;
   text-decoration: none;
-  border-radius: 30px; /* bordes redondeados tipo píldora */
+  border-radius: 30px;
   font-weight: 500;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.15); /* sombra suave */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
   transition: all 0.3s ease;
-  cursor: pointer;
 }
 
 .btn:hover {
-  background-color: #3b82f6; /* azul más claro al pasar el mouse */
-  transform: translateY(-3px) scale(1.05); /* elevación y leve aumento */
-  box-shadow: 0 8px 15px rgba(0,0,0,0.2); /* sombra más marcada */
+  background-color: #3b82f6;
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
 }
 
-
-/* Footer */
-footer {
-  text-align: center;
-  padding: 1rem;
-  background-color: #f5e9d3;
-  margin-top: 3rem;
-  font-size: 0.9rem;
-  color: #555;
-}
-
-/* Scroll suave */
-html {
-  scroll-behavior: smooth;
+/* Responsive: una columna en móviles */
+@media (max-width: 768px) {
+  .parent {
+    grid-template-columns: 1fr;
+  }
 }
