@@ -103,3 +103,48 @@ footer {
 html {
   scroll-behavior: smooth;
 }
+/* === Contenedor de los roles === */
+.roles-container {
+  display: flex;
+  flex-direction: column; /* apila las tarjetas verticalmente */
+  gap: 2rem; /* separación entre tarjetas */
+  margin-top: 2rem;
+}
+
+/* === Tarjetas individuales === */
+.rol-card {
+  background-color: #fff;
+  border: 1px solid #e8dcc4;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 100%; /* ocupa todo el ancho del contenedor */
+}
+
+.rol-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* === Títulos de los roles === */
+.rol-card h3 {
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* === Párrafos dentro de las tarjetas === */
+.rol-card p {
+  margin-bottom: 0.8rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.rol-card strong {
+  color: #1e3a8a;
+}
+
+.rol-card em {
+  color: #555;
+}

@@ -5,29 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Scrum y Kanban - Metodologías Ágiles</title>
     <link rel="stylesheet" href="../F/css/navbar.css" />
-    <link rel="stylesheet" href="../F/css/Metodologia_detalle.css">
+    <link rel="stylesheet" href="../F/css/Metodologia_detalle.css" />
   </head>
   <body>
     <header>
       <nav>
         <ul>
           <li><a href="index.html">Inicio</a></li>
-          <li><a href="gestion_calidad.html">Gestión de la Calidad</a></li>
-          <li><a href="procesos.html">Procesos de Desarrollo</a></li>
           <li>
-            <a href="Metodologias.html">Metodologías &#x25BC;</a>
-            <ul>
-              <li>
-                <a href="Metodologias.html#metodologias">Tradicionales</a>
-              </li>
-              <li><a href="Metodologias.html#modelo_iterativo">Ágiles</a></li>
-              <li><a href="Metodologias.html#sdlc">Ciclo de Desarrollo</a></li>
-            </ul>
+            <a href="gestion_calidad.html"
+              >Gestión de la Calidad del Software</a
+            >
+          </li>
+          <li>
+            <a href="Metodologias_detalle.html">Metodologías en detalle</a>
+          </li>
+          <li>
+            <a href="Procesos_Desarrollo.html"
+              >Procesos de Desarrollo de Software</a
+            >
           </li>
           <li><a href="recursos.html">Recursos y Aprendizaje</a></li>
           <li><a href="nosotros.html">Sobre Nosotros</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
-          <li><a href="funcionalidades.html">Extras</a></li>
         </ul>
       </nav>
     </header>
@@ -81,53 +80,67 @@
           maximizar el valor entregado al cliente.
         </p>
 
-        <h3>1. Product Owner (Propietario del Producto)</h3>
-        <p>
-          Es la persona encargada de definir la visión del producto y priorizar
-          las necesidades del cliente. Su principal responsabilidad es gestionar
-          el <strong>Product Backlog</strong>, que es la lista de todas las
-          características, requisitos y mejoras que debe tener el producto.
-        </p>
-        <p>
-          El Product Owner decide qué tareas tienen más valor para el negocio y
-          en qué orden deben desarrollarse. También se mantiene en contacto
-          constante con los interesados (<em>stakeholders</em>) para entender
-          sus necesidades y traducirlas en objetivos concretos para el equipo.
-        </p>
-        <p>
-          En resumen, el Product Owner responde por el <strong>“qué”</strong> y
-          el <strong>“por qué”</strong> del producto: qué se debe hacer y por
-          qué es importante hacerlo.
-        </p>
+        <div class="roles-container">
+          <div class="rol-card">
+            <h3>1. Product Owner (Propietario del Producto)</h3>
+            <p>
+              Es la persona encargada de definir la visión del producto y
+              priorizar las necesidades del cliente. Su principal
+              responsabilidad es gestionar el <strong>Product Backlog</strong>,
+              que contiene las características, requisitos y mejoras del
+              producto.
+            </p>
+            <p>
+              El Product Owner decide qué tareas aportan más valor al negocio y
+              en qué orden deben desarrollarse. También se comunica con los
+              interesados (<em>stakeholders</em>) para traducir sus necesidades
+              en objetivos concretos.
+            </p>
+            <p>
+              En resumen, el Product Owner responde por el
+              <strong>“qué”</strong> y el <strong>“por qué”</strong> del
+              producto: qué se debe hacer y por qué es importante.
+            </p>
+          </div>
 
-        <h3>2. Scrum Master</h3>
-        <p>
-          El Scrum Master actúa como facilitador, mentor y protector del proceso
-          Scrum. Su función es ayudar al equipo a aplicar correctamente los
-          principios ágiles, eliminar impedimentos que dificulten el trabajo y
-          promover la mejora continua.
-        </p>
-        <p>
-          No es un jefe ni un supervisor, sino un
-          <strong>líder servicial</strong> que fomenta la comunicación, el
-          respeto y la autoorganización. También se encarga de que las reuniones
-          se realicen adecuadamente y de mantener un ambiente colaborativo y
-          productivo.
-        </p>
+          <div class="rol-card">
+            <h3>2. Scrum Master</h3>
+            <p>
+              Actúa como facilitador, mentor y protector del proceso Scrum. Su
+              función es ayudar al equipo a aplicar correctamente los principios
+              ágiles, eliminar impedimentos y promover la mejora continua.
+            </p>
+            <p>
+              No es un jefe ni un supervisor, sino un
+              <strong>líder servicial</strong> que fomenta la comunicación, el
+              respeto y la autoorganización. Además, se asegura de que las
+              reuniones Scrum se realicen correctamente y que el ambiente de
+              trabajo sea colaborativo.
+            </p>
+          </div>
 
-        <h3>3. Development Team (Equipo de Desarrollo)</h3>
-        <p>
-          Está formado por los profesionales que diseñan, desarrollan, prueban e
-          implementan el producto. Son multidisciplinarios, es decir, entre
-          todos poseen las habilidades necesarias para entregar un incremento
-          funcional al final de cada sprint.
-        </p>
-        <p>
-          El equipo se organiza por sí mismo: decide cómo realizar el trabajo,
-          cómo distribuir las tareas y cómo alcanzar el objetivo del sprint.
-          Todos los miembros comparten la responsabilidad del resultado, sin
-          jerarquías internas.
-        </p>
+          <div class="rol-card">
+            <h3>3. Development Team (Equipo de Desarrollo)</h3>
+            <p>
+              Está formado por los profesionales que diseñan, desarrollan,
+              prueban e implementan el producto. Son multidisciplinarios, es
+              decir, poseen las habilidades necesarias para entregar un
+              incremento funcional al final de cada sprint.
+            </p>
+            <p>
+              El equipo se organiza por sí mismo: decide cómo realizar el
+              trabajo y cómo alcanzar el objetivo del sprint. Todos los miembros
+              comparten la responsabilidad del resultado, sin jerarquías
+              internas.
+            </p>
+            <p>
+              Dentro del equipo puede haber distintos especialistas
+              (programadores, diseñadores, analistas, testers, etc.), pero en
+              Scrum se los considera a todos como
+              <strong>Desarrolladores</strong>.
+            </p>
+          </div>
+        </div>
       </section>
 
       <section class="sprint">
@@ -266,86 +279,49 @@
               <li>En proceso (In Progress)</li>
               <li>Hecho (Done)</li>
             </ul>
-            Esto permite ver de un vistazo el estado general del trabajo y
-            detectar sobrecargas o bloqueos.
           </li>
           <li>
-            <strong
-              >Limitar el trabajo en progreso (WIP - Work In Progress):</strong
-            >
-            Kanban establece un límite en la cantidad de tareas que pueden estar
-            en proceso al mismo tiempo. Esto ayuda a evitar la multitarea
-            excesiva, reduce los errores y mejora la concentración del equipo.
+            <strong>Limitar el trabajo en progreso (WIP):</strong> Kanban
+            establece un límite en la cantidad de tareas que pueden estar en
+            proceso al mismo tiempo.
           </li>
           <li>
             <strong>Gestionar el flujo:</strong> El objetivo es mantener un
-            flujo de trabajo constante y equilibrado, sin interrupciones. Se
-            analizan los tiempos de entrega, los retrasos y los bloqueos para
-            realizar mejoras continuas en la forma de trabajar.
+            flujo constante y equilibrado, sin interrupciones.
           </li>
           <li>
-            <strong>Hacer explícitas las políticas del proceso:</strong> Las
-            reglas de cómo se trabaja, cómo se mueven las tareas o cómo se
-            aprueban deben estar claras y visibles para todos. Esto fomenta la
-            transparencia y la responsabilidad compartida.
+            <strong>Hacer explícitas las políticas:</strong> Las reglas deben
+            estar claras y visibles para todos.
           </li>
           <li>
-            <strong>Mejorar de forma continua:</strong> Kanban no impone grandes
-            cambios de golpe, sino que promueve mejoras incrementales basadas en
-            la observación y el aprendizaje. El equipo analiza los resultados y
-            propone pequeños ajustes que optimizan el proceso a lo largo del
-            tiempo.
+            <strong>Mejorar de forma continua:</strong> Kanban promueve mejoras
+            incrementales basadas en observación y aprendizaje.
           </li>
         </ol>
 
         <h2>Elementos del Sistema Kanban</h2>
         <ol>
           <li>
-            <strong>Tablero Kanban (Kanban Board):</strong> Es la representación
-            visual del proceso. Puede ser físico (con post-its en una pizarra) o
-            digital (en herramientas como Trello, Jira, Asana o Monday). El
-            tablero muestra las distintas etapas del flujo de trabajo y las
-            tareas que se mueven de una columna a otra.
+            <strong>Tablero Kanban (Kanban Board):</strong> Representación
+            visual del proceso, físico o digital (Trello, Jira, etc.).
           </li>
           <li>
             <strong>Tarjetas Kanban:</strong> Cada tarjeta representa una tarea
-            o ítem de trabajo. Contiene información básica como el nombre de la
-            tarea, la persona responsable, la prioridad, la fecha límite o el
-            estado actual. Al mover la tarjeta por las columnas, se puede ver
-            fácilmente el avance del trabajo.
+            o ítem de trabajo con su información básica.
           </li>
           <li>
-            <strong>Flujo de trabajo (Workflow):</strong> Define los pasos que
-            debe seguir cada tarea desde que se inicia hasta que se completa.
-            Este flujo puede variar según el tipo de proyecto, pero siempre debe
-            estar claramente definido y ser comprensible para todos los miembros
-            del equipo.
+            <strong>Flujo de trabajo (Workflow):</strong> Define los pasos desde
+            el inicio hasta la finalización de una tarea.
           </li>
         </ol>
 
         <h2>Beneficios de Kanban</h2>
         <ul>
-          <li>
-            Mayor visibilidad y control del proceso: todos pueden ver el estado
-            del trabajo y comprender qué se está haciendo.
-          </li>
-          <li>
-            Reducción de cuellos de botella: al visualizar el flujo, es más
-            fácil identificar las etapas donde se acumulan tareas.
-          </li>
-          <li>
-            Mejor organización y enfoque: al limitar el trabajo en progreso, el
-            equipo se concentra en finalizar tareas antes de comenzar nuevas.
-          </li>
-          <li>
-            Entrega continua de valor: al tener un flujo constante, las tareas
-            se completan de forma más rápida y regular.
-          </li>
-          <li>
-            Facilidad de adaptación: Kanban es flexible y puede aplicarse en
-            diferentes tipos de equipos o industrias, desde desarrollo de
-            software hasta gestión administrativa o marketing.
-          </li>
+          <li>Mayor visibilidad y control del proceso.</li>
+          <li>Reducción de cuellos de botella.</li>
+          <li>Mejor organización y enfoque.</li>
+          <li>Entrega continua de valor.</li>
+          <li>Facilidad de adaptación a distintos equipos.</li>
         </ul>
         <img
           src="../F/imagenes/kanban_Met_Detalle.png"
