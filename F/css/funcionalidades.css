@@ -1,13 +1,4 @@
-body {
-  margin: 0;
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  background-color: #fdf7ed;
-  color: #333;
-  line-height: 1.6;
-  padding-top: 100px;
-}
-
-main {
+main section{
   padding: 2rem 3rem;
   text-align: center;
 }
