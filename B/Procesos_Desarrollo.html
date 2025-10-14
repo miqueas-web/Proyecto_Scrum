@@ -6,6 +6,7 @@
     <title>Metodologías Ágiles y Modelos Tradicionales</title>
     <link rel="stylesheet" href="../F/css/Procesos_Desarrollo.css" />
     <link rel="stylesheet" href="../F/css/navbar.css" />
+    <link rel="stylesheet" href="../F/css/imagenes.css" />
   </head>
   <body>
     <header>
@@ -32,227 +33,8 @@
     </header>
 
     <main>
-      <h1>Metodologías, Scrum, Kanban y XP</h1>
-
-      <section class="Metodologias_tradicionales" id="metodologias">
-  <h2>Metodologías tradicionales</h2>
-  <p>
-    Las metodologías tradicionales de desarrollo de software surgieron antes del enfoque ágil y se caracterizan por seguir un proceso secuencial, estructurado y planificado. Cada etapa del desarrollo debe completarse completamente antes de avanzar a la siguiente. Son ideales para proyectos grandes, estables y con requisitos bien definidos desde el inicio.
-  </p>
-
-  <!-- MODELO EN V -->
-  <div class="modelo_v">
-    <h3>Modelo en V</h3>
-    <p>
-      El modelo en V es una metodología clásica que enfatiza la planificación detallada, la verificación y validación en cada etapa del desarrollo. Su estructura se asemeja a la letra V, reflejando la relación entre fases de desarrollo y pruebas correspondientes.
-    </p>
-
-    <h3>Etapas</h3>
-    <ol>
-      <li>
-        <strong>Análisis y Definición de Necesidades:</strong> Se identifican y documentan todos los requisitos del proyecto, se analiza su viabilidad y se establecen los objetivos principales. Esto asegura que el proyecto tenga una base sólida antes de comenzar el diseño.
-      </li>
-      <li>
-        <strong>Especificaciones del Sistema:</strong> Se detallan los requisitos funcionales y no funcionales, definiendo claramente qué debe hacer el sistema y cómo debe comportarse bajo diferentes condiciones.
-      </li>
-      <li>
-        <strong>Diseño de la Arquitectura y Diseño Detallado:</strong> Se planifican los componentes, módulos e interfaces del sistema. Se elaboran diagramas y estructuras de datos necesarias, preparando todo para la codificación.
-      </li>
-      <li>
-        <strong>Codificación:</strong> El software se desarrolla conforme al diseño detallado, escribiendo el código de manera organizada y siguiendo estándares de programación.
-      </li>
-      <li>
-        <strong>Pruebas de Unidad e Integración:</strong> Se prueba cada módulo por separado y luego se verifica su correcta integración con otros módulos, asegurando que todas las funciones trabajen en conjunto.
-      </li>
-      <li>
-        <strong>Pruebas de Sistema y Validación:</strong> Se realiza la validación completa del producto, comparando los resultados con los requisitos iniciales para garantizar que el software cumpla con los objetivos y estándares de calidad.
-      </li>
-    </ol>
-
-    <h3>Dónde se utiliza</h3>
-    <p>
-      Proyectos que requieren alta precisión, control riguroso y trazabilidad completa: sectores militares, públicos, investigación científica y desarrollo de software crítico. Es ideal para sistemas que no toleran fallos, como software médico o sistemas de control industrial.
-    </p>
-
-    <h3>Ventajas</h3>
-    <ul>
-      <li>Estructura clara y organizada, facilita la planificación y control del proyecto.</li>
-      <li>Detección temprana de errores gracias a la correlación entre desarrollo y pruebas.</li>
-      <li>Alta trazabilidad entre requisitos, diseño, codificación y pruebas.</li>
-      <li>Proporciona un enfoque sistemático que reduce riesgos en proyectos complejos.</li>
-    </ul>
-
-    <h3>Desventajas</h3>
-    <ul>
-      <li>Rigidez ante cambios en los requisitos durante el desarrollo.</li>
-      <li>Requiere definición completa de requisitos desde el inicio, lo que puede ser difícil en proyectos dinámicos.</li>
-      <li>Puede ser costoso en tiempo si se detectan errores tardíamente.</li>
-      <li>No es adecuado para proyectos donde se espera innovación constante o cambios frecuentes.</li>
-    </ul>
-
-    <h3>Partes del modelo</h3>
-    <img src="../F/imagenes/Partes_Modelo_en_V.png" alt="Modelo en V" />
-  </div>
-
-  <!-- MODELO EN CASCADA -->
-  <div class="modelo_cascada">
-    <h3>Modelo en Cascada</h3>
-    <p>
-      El modelo en cascada sigue un enfoque secuencial donde cada fase debe completarse antes de pasar a la siguiente. Permite retroalimentación limitada, pero el costo de cambios aumenta conforme avanza el proyecto.
-    </p>
-
-    <h3>Fases</h3>
-    <ol>
-      <li>
-        <strong>Recolección de requisitos:</strong> Se obtienen todos los requisitos del sistema de manera detallada, definiendo las funcionalidades que se espera del software.
-      </li>
-      <li>
-        <strong>Diseño:</strong> Se establece cómo se construirá el sistema, la arquitectura, los componentes y las interfaces. También se diseñan bases de datos, algoritmos y diagramas necesarios.
-      </li>
-      <li>
-        <strong>Implementación:</strong> Se codifica el software según el diseño. Cada módulo se desarrolla y documenta cuidadosamente.
-      </li>
-      <li>
-        <strong>Pruebas:</strong> Se verifican y validan los módulos desarrollados para asegurar que cumplen con los requisitos y funcionan correctamente.
-      </li>
-      <li>
-        <strong>Despliegue:</strong> El software se entrega al usuario final y se pone en funcionamiento en su entorno.
-      </li>
-      <li>
-        <strong>Mantenimiento:</strong> Se realizan correcciones, mejoras y actualizaciones para mantener la utilidad y eficiencia del sistema a lo largo del tiempo.
-      </li>
-    </ol>
-
-    <h3>Dónde se utiliza</h3>
-    <p>
-      Proyectos con requisitos estables y bien definidos, donde los cambios son poco frecuentes y la planificación inicial es crítica. Ideal para sistemas de información empresariales y aplicaciones con procesos repetitivos.
-    </p>
-
-    <h3>Ventajas</h3>
-    <ul>
-      <li>Simplicidad y lógica clara en la ejecución del proyecto.</li>
-      <li>Facilidad para planificar y estimar tiempos y costos con precisión.</li>
-      <li>Control secuencial de cada fase antes de avanzar a la siguiente.</li>
-      <li>Documentación detallada que facilita mantenimiento y soporte futuro.</li>
-    </ul>
-
-    <h3>Desventajas</h3>
-    <ul>
-      <li>Poca flexibilidad ante cambios de requisitos.</li>
-      <li>Entrega de valor al final del proyecto, sin versiones intermedias funcionales.</li>
-      <li>Retrasos o errores en fases iniciales afectan todo el proyecto.</li>
-      <li>No fomenta la retroalimentación continua del usuario.</li>
-    </ul>
-
-    <img src="../F/imagenes/Modelo_Cascada.png" alt="Modelo en cascada" />
-  </div>
-
-  <!-- MODELO ITERATIVO -->
-  <div class="modelo_iterativo">
-    <h3>Modelo Iterativo</h3>
-    <p>
-      El modelo iterativo se basa en ciclos repetidos de desarrollo, prueba y ajuste. Permite adaptarse a cambios, optimizar recursos y recibir retroalimentación temprana del usuario, mejorando continuamente el producto.
-    </p>
-
-    <h3>Etapas</h3>
-    <ol>
-      <li>
-        <strong>Planificación:</strong> Definir objetivos y requisitos iniciales del proyecto, identificando las funcionalidades clave para el primer ciclo.
-      </li>
-      <li>
-        <strong>Diseño de prototipo:</strong> Crear un prototipo básico que refleje las ideas iniciales y permita pruebas tempranas.
-      </li>
-      <li>
-        <strong>Desarrollo:</strong> Implementar funciones necesarias para probar el prototipo y validar conceptos.
-      </li>
-      <li>
-        <strong>Pruebas:</strong> Evaluar el prototipo, detectar errores y áreas de mejora.
-      </li>
-      <li>
-        <strong>Feedback:</strong> Recopilar opiniones de los usuarios y analizar resultados para decidir ajustes.
-      </li>
-      <li>
-        <strong>Mejora:</strong> Ajustar el prototipo según el feedback y repetir el ciclo, refinando el producto en cada iteración.
-      </li>
-    </ol>
-
-    <h3>Dónde se utiliza</h3>
-    <p>
-      Proyectos donde los requisitos pueden evolucionar y se busca entregar valor temprano, como aplicaciones interactivas, software web y móviles, o sistemas con alta incertidumbre en los requerimientos.
-    </p>
-
-    <h3>Ventajas</h3>
-    <ul>
-      <li>Entrega temprana de prototipos funcionales.</li>
-      <li>Adaptable a cambios en los requisitos.</li>
-      <li>Mejora continua basada en feedback real.</li>
-      <li>Reducción de riesgos al detectar problemas en etapas tempranas.</li>
-    </ul>
-
-    <h3>Desventajas</h3>
-    <ul>
-      <li>Requiere coordinación constante del equipo.</li>
-      <li>Puede ser más costoso en tiempo si los ciclos son muy largos.</li>
-      <li>Dificultad para estimar tiempos y costos iniciales con precisión.</li>
-      <li>Necesita seguimiento y documentación continua de cada iteración.</li>
-    </ul>
-
-    <!-- Puedes agregar aquí una imagen si quieres, por ejemplo -->
-    <!-- <img src="../F/imagenes/Modelo_Iterativo.png" alt="Modelo Iterativo" /> -->
-  </div>
-
-  <!-- MODELO INCREMENTAL -->
-  <div class="modelo_incremental">
-    <h3>Modelo Incremental</h3>
-    <p>
-      El modelo incremental combina elementos del modelo en cascada con un enfoque iterativo. El sistema se desarrolla por partes o incrementos, donde cada entrega parcial agrega funcionalidad al producto anterior, permitiendo retroalimentación temprana y adaptación a cambios.
-    </p>
-
-    <h3>Etapas</h3>
-    <ol>
-      <li>
-        <strong>Planificación de incrementos:</strong> Dividir el proyecto en módulos o componentes más pequeños, identificando prioridades y dependencias.
-      </li>
-      <li>
-        <strong>Desarrollo de cada incremento:</strong> Cada módulo pasa por análisis, diseño, implementación y pruebas, asegurando que sea funcional y cumpla requisitos.
-      </li>
-      <li>
-        <strong>Integración gradual:</strong> Los incrementos se integran progresivamente, construyendo versiones cada vez más completas del sistema.
-      </li>
-      <li>
-        <strong>Feedback y mejora:</strong> Se recibe retroalimentación del usuario, se corrigen errores y se ajusta la planificación de los siguientes incrementos.
-      </li>
-    </ol>
-
-    <h3>Dónde se utiliza</h3>
-    <p>
-      Proyectos grandes o complejos que requieren entregas parciales rápidas, retroalimentación frecuente del usuario y reducción de riesgos mediante versiones funcionales intermedias.
-    </p>
-
-    <h3>Ventajas</h3>
-    <ul>
-      <li>Entregas parciales más rápidas, permitiendo obtener valor antes de finalizar todo el proyecto.</li>
-      <li>Mayor flexibilidad frente a cambios de requisitos.</li>
-      <li>Facilidad de mantenimiento y mejora continua.</li>
-      <li>Integración gradual que reduce riesgos y facilita la gestión de errores.</li>
-    </ul>
-
-    <h3>Desventajas</h3>
-    <ul>
-      <li>Requiere planificación inicial cuidadosa para evitar problemas de integración.</li>
-      <li>Complejidad en la integración de incrementos puede generar errores.</li>
-      <li>Necesita gestión constante y supervisión de cada incremento.</li>
-      <li>Dependencias entre módulos pueden causar retrasos o ajustes adicionales.</li>
-    </ul>
-
-    <!-- Puedes agregar aquí una imagen si quieres -->
-    <!-- <img src="../F/imagenes/Modelo_Incremental.png" alt="Modelo Incremental" /> -->
-  </div>
-</section>
-
-
-
-      <!-- Ciclo de vida del desarrollo de software -->
+      <h1>Procesos de desarrollo de software</h1>
+            <!-- Ciclo de vida del desarrollo de software -->
       <section class="ciclo_software" id="sdlc">
         <h2>El ciclo de vida del desarrollo de software (SDLC)</h2>
 
@@ -267,7 +49,7 @@
           medirse.
         </p>
 
-        <h3>Importancia del SDLC</h3>
+        <h4>Importancia del SDLC</h4>
         <p>
           El desarrollo de software es difícil de administrar debido a los
           requisitos cambiantes, los avances tecnológicos y la colaboración
@@ -277,7 +59,7 @@
           desarrollo por adelantado y planificar cómo alcanzarlos.
         </p>
 
-        <h3>Ventajas del SDLC</h3>
+        <h4>Ventajas del SDLC</h4>
         <ul>
           <li>
             Mayor visibilidad del proceso de desarrollo para todas las partes
@@ -293,7 +75,7 @@
           </li>
         </ul>
 
-        <h3>¿Cómo funciona el SDLC?</h3>
+        <h4>¿Cómo funciona el SDLC?</h4>
         <p>
           El SDLC describe varias tareas necesarias para crear una aplicación de
           software. El proceso de desarrollo pasa por varias etapas mientras los
@@ -345,7 +127,7 @@
           </li>
         </ol>
 
-        <h3>Modelos de SDLC</h3>
+        <h4>Modelos de SDLC</h4>
         <p>
           Un modelo de SDLC organiza de manera conceptual las fases del ciclo de
           vida para que las organizaciones puedan implementarlo de forma óptima.
@@ -406,6 +188,443 @@
           </li>
         </ol>
       </section>
+
+      <section class="Metodologias_tradicionales" id="metodologias">
+        <h2>Metodologías tradicionales</h2>
+        <p>
+          Las metodologías tradicionales de desarrollo de software surgieron
+          antes del enfoque ágil y se caracterizan por seguir un proceso
+          secuencial, estructurado y planificado. Cada etapa del desarrollo debe
+          completarse completamente antes de avanzar a la siguiente. Son ideales
+          para proyectos grandes, estables y con requisitos bien definidos desde
+          el inicio.
+        </p>
+
+        <!-- MODELO EN V -->
+        <div class="modelo_v">
+          <h3>Modelo en V</h3>
+          <p>
+            El modelo en V es una metodología clásica que enfatiza la
+            planificación detallada, la verificación y validación en cada etapa
+            del desarrollo. Su estructura se asemeja a la letra V, reflejando la
+            relación entre fases de desarrollo y pruebas correspondientes.
+          </p>
+
+          <h4>Etapas</h4>
+          <ol>
+            <li>
+              <strong>Análisis y Definición de Necesidades:</strong> Se
+              identifican y documentan todos los requisitos del proyecto, se
+              analiza su viabilidad y se establecen los objetivos principales.
+              Esto asegura que el proyecto tenga una base sólida antes de
+              comenzar el diseño.
+            </li>
+            <li>
+              <strong>Especificaciones del Sistema:</strong> Se detallan los
+              requisitos funcionales y no funcionales, definiendo claramente qué
+              debe hacer el sistema y cómo debe comportarse bajo diferentes
+              condiciones.
+            </li>
+            <li>
+              <strong>Diseño de la Arquitectura y Diseño Detallado:</strong> Se
+              planifican los componentes, módulos e interfaces del sistema. Se
+              elaboran diagramas y estructuras de datos necesarias, preparando
+              todo para la codificación.
+            </li>
+            <li>
+              <strong>Codificación:</strong> El software se desarrolla conforme
+              al diseño detallado, escribiendo el código de manera organizada y
+              siguiendo estándares de programación.
+            </li>
+            <li>
+              <strong>Pruebas de Unidad e Integración:</strong> Se prueba cada
+              módulo por separado y luego se verifica su correcta integración
+              con otros módulos, asegurando que todas las funciones trabajen en
+              conjunto.
+            </li>
+            <li>
+              <strong>Pruebas de Sistema y Validación:</strong> Se realiza la
+              validación completa del producto, comparando los resultados con
+              los requisitos iniciales para garantizar que el software cumpla
+              con los objetivos y estándares de calidad.
+            </li>
+          </ol>
+          <img src="../F/imagenes/Partes_Modelo_en_V.png" alt="Modelo en V" />
+
+          <h4>Dónde se utiliza</h4>
+          <p>
+            Proyectos que requieren alta precisión, control riguroso y
+            trazabilidad completa: sectores militares, públicos, investigación
+            científica y desarrollo de software crítico. Es ideal para sistemas
+            que no toleran fallos, como software médico o sistemas de control
+            industrial.
+          </p>
+
+          <h4>Ventajas</h4>
+          <ul>
+            <li>
+              Estructura clara y organizada, facilita la planificación y control
+              del proyecto.
+            </li>
+            <li>
+              Detección temprana de errores gracias a la correlación entre
+              desarrollo y pruebas.
+            </li>
+            <li>
+              Alta trazabilidad entre requisitos, diseño, codificación y
+              pruebas.
+            </li>
+            <li>
+              Proporciona un enfoque sistemático que reduce riesgos en proyectos
+              complejos.
+            </li>
+          </ul>
+
+          <h4>Desventajas</h4>
+          <ul>
+            <li>
+              Rigidez ante cambios en los requisitos durante el desarrollo.
+            </li>
+            <li>
+              Requiere definición completa de requisitos desde el inicio, lo que
+              puede ser difícil en proyectos dinámicos.
+            </li>
+            <li>
+              Puede ser costoso en tiempo si se detectan errores tardíamente.
+            </li>
+            <li>
+              No es adecuado para proyectos donde se espera innovación constante
+              o cambios frecuentes.
+            </li>
+          </ul>
+        </div>
+
+        <!-- MODELO EN CASCADA -->
+        <div class="modelo_cascada">
+          <h3>Modelo en Cascada</h3>
+          <p>
+            El modelo en cascada sigue un enfoque secuencial donde cada fase
+            debe completarse antes de pasar a la siguiente. Permite
+            retroalimentación limitada, pero el costo de cambios aumenta
+            conforme avanza el proyecto.
+          </p>
+
+          <h4>Fases</h4>
+          <ol>
+            <li>
+              <strong>Recolección de requisitos:</strong> Se obtienen todos los
+              requisitos del sistema de manera detallada, definiendo las
+              funcionalidades que se espera del software.
+            </li>
+            <li>
+              <strong>Diseño:</strong> Se establece cómo se construirá el
+              sistema, la arquitectura, los componentes y las interfaces.
+              También se diseñan bases de datos, algoritmos y diagramas
+              necesarios.
+            </li>
+            <li>
+              <strong>Implementación:</strong> Se codifica el software según el
+              diseño. Cada módulo se desarrolla y documenta cuidadosamente.
+            </li>
+            <li>
+              <strong>Pruebas:</strong> Se verifican y validan los módulos
+              desarrollados para asegurar que cumplen con los requisitos y
+              funcionan correctamente.
+            </li>
+            <li>
+              <strong>Despliegue:</strong> El software se entrega al usuario
+              final y se pone en funcionamiento en su entorno.
+            </li>
+            <li>
+              <strong>Mantenimiento:</strong> Se realizan correcciones, mejoras
+              y actualizaciones para mantener la utilidad y eficiencia del
+              sistema a lo largo del tiempo.
+            </li>
+          </ol>
+          <img src="../F/imagenes/Modelo_Cascada.png" alt="Modelo en cascada" />
+
+          <h4>Dónde se utiliza</h4>
+          <p>
+            Proyectos con requisitos estables y bien definidos, donde los
+            cambios son poco frecuentes y la planificación inicial es crítica.
+            Ideal para sistemas de información empresariales y aplicaciones con
+            procesos repetitivos.
+          </p>
+
+          <h4>Ventajas</h4>
+          <ul>
+            <li>Simplicidad y lógica clara en la ejecución del proyecto.</li>
+            <li>
+              Facilidad para planificar y estimar tiempos y costos con
+              precisión.
+            </li>
+            <li>
+              Control secuencial de cada fase antes de avanzar a la siguiente.
+            </li>
+            <li>
+              Documentación detallada que facilita mantenimiento y soporte
+              futuro.
+            </li>
+          </ul>
+
+          <h4>Desventajas</h4>
+          <ul>
+            <li>Poca flexibilidad ante cambios de requisitos.</li>
+            <li>
+              Entrega de valor al final del proyecto, sin versiones intermedias
+              funcionales.
+            </li>
+            <li>
+              Retrasos o errores en fases iniciales afectan todo el proyecto.
+            </li>
+            <li>No fomenta la retroalimentación continua del usuario.</li>
+          </ul>
+        </div>
+
+        <!-- MODELO ITERATIVO -->
+        <div class="modelo_iterativo">
+          <h3>Modelo Iterativo</h3>
+          <p>
+            El modelo iterativo se basa en ciclos repetidos de desarrollo,
+            prueba y ajuste. Permite adaptarse a cambios, optimizar recursos y
+            recibir retroalimentación temprana del usuario, mejorando
+            continuamente el producto.
+          </p>
+
+          <h4>Etapas</h4>
+          <ol>
+            <li>
+              <strong>Planificación:</strong> Definir objetivos y requisitos
+              iniciales del proyecto, identificando las funcionalidades clave
+              para el primer ciclo.
+            </li>
+            <li>
+              <strong>Diseño de prototipo:</strong> Crear un prototipo básico
+              que refleje las ideas iniciales y permita pruebas tempranas.
+            </li>
+            <li>
+              <strong>Desarrollo:</strong> Implementar funciones necesarias para
+              probar el prototipo y validar conceptos.
+            </li>
+            <li>
+              <strong>Pruebas:</strong> Evaluar el prototipo, detectar errores y
+              áreas de mejora.
+            </li>
+            <li>
+              <strong>Feedback:</strong> Recopilar opiniones de los usuarios y
+              analizar resultados para decidir ajustes.
+            </li>
+            <li>
+              <strong>Mejora:</strong> Ajustar el prototipo según el feedback y
+              repetir el ciclo, refinando el producto en cada iteración.
+            </li>
+          </ol>
+          <img src="../F/imagenes/Iterativo.png" alt="Modelo iterativo" />
+          <h4>Dónde se utiliza</h4>
+          <p>
+            Proyectos donde los requisitos pueden evolucionar y se busca
+            entregar valor temprano, como aplicaciones interactivas, software
+            web y móviles, o sistemas con alta incertidumbre en los
+            requerimientos.
+          </p>
+
+          <h4>Ventajas</h4>
+          <ul>
+            <li>Entrega temprana de prototipos funcionales.</li>
+            <li>Adaptable a cambios en los requisitos.</li>
+            <li>Mejora continua basada en feedback real.</li>
+            <li>
+              Reducción de riesgos al detectar problemas en etapas tempranas.
+            </li>
+          </ul>
+
+          <h4>Desventajas</h4>
+          <ul>
+            <li>Requiere coordinación constante del equipo.</li>
+            <li>
+              Puede ser más costoso en tiempo si los ciclos son muy largos.
+            </li>
+            <li>
+              Dificultad para estimar tiempos y costos iniciales con precisión.
+            </li>
+            <li>
+              Necesita seguimiento y documentación continua de cada iteración.
+            </li>
+          </ul>
+        </div>
+
+        <!-- MODELO INCREMENTAL -->
+        <div class="modelo_incremental">
+          <h3>Modelo Incremental</h3>
+          <p>
+            El modelo incremental combina elementos del modelo en cascada con un
+            enfoque iterativo. El sistema se desarrolla por partes o
+            incrementos, donde cada entrega parcial agrega funcionalidad al
+            producto anterior, permitiendo retroalimentación temprana y
+            adaptación a cambios.
+          </p>
+
+          <h4>Etapas</h4>
+          <ol>
+            <li>
+              <strong>Planificación de incrementos:</strong> Dividir el proyecto
+              en módulos o componentes más pequeños, identificando prioridades y
+              dependencias.
+            </li>
+            <li>
+              <strong>Desarrollo de cada incremento:</strong> Cada módulo pasa
+              por análisis, diseño, implementación y pruebas, asegurando que sea
+              funcional y cumpla requisitos.
+            </li>
+            <li>
+              <strong>Integración gradual:</strong> Los incrementos se integran
+              progresivamente, construyendo versiones cada vez más completas del
+              sistema.
+            </li>
+            <li>
+              <strong>Feedback y mejora:</strong> Se recibe retroalimentación
+              del usuario, se corrigen errores y se ajusta la planificación de
+              los siguientes incrementos.
+            </li>
+          </ol>
+          <img src="../F/imagenes/Incremental.png" alt="Modelo Incremental" />
+          <h4>Dónde se utiliza</h4>
+          <p>
+            Proyectos grandes o complejos que requieren entregas parciales
+            rápidas, retroalimentación frecuente del usuario y reducción de
+            riesgos mediante versiones funcionales intermedias.
+          </p>
+
+          <h4>Ventajas</h4>
+          <ul>
+            <li>
+              Entregas parciales más rápidas, permitiendo obtener valor antes de
+              finalizar todo el proyecto.
+            </li>
+            <li>Mayor flexibilidad frente a cambios de requisitos.</li>
+            <li>Facilidad de mantenimiento y mejora continua.</li>
+            <li>
+              Integración gradual que reduce riesgos y facilita la gestión de
+              errores.
+            </li>
+          </ul>
+
+          <h4>Desventajas</h4>
+          <ul>
+            <li>
+              Requiere planificación inicial cuidadosa para evitar problemas de
+              integración.
+            </li>
+            <li>
+              Complejidad en la integración de incrementos puede generar
+              errores.
+            </li>
+            <li>
+              Necesita gestión constante y supervisión de cada incremento.
+            </li>
+            <li>
+              Dependencias entre módulos pueden causar retrasos o ajustes
+              adicionales.
+            </li>
+          </ul>
+        </div>
+        <!-- METODOLOGÍAS ÁGILES -->
+        <div class="metodologias_agiles">
+          <h2>Metodologías Ágiles</h2>
+          <p>
+            Las metodologías ágiles son enfoques modernos de desarrollo de
+            software que priorizan la colaboración, la entrega rápida de valor y
+            la adaptación al cambio. A diferencia de los métodos tradicionales,
+            buscan flexibilidad, comunicación constante y mejora continua.
+          </p>
+
+        <!-- SCRUM -->
+        <div class="scrum">
+          <h3>Scrum</h3>
+          <p>
+            Scrum es una de las metodologías ágiles más utilizadas. Organiza el
+            trabajo en ciclos cortos llamados <strong>sprints</strong>, donde el
+            equipo entrega versiones funcionales del producto de forma
+            incremental y recibe retroalimentación constante.
+          </p>
+
+          <img src="../F/imagenes/Desarrollor-Scrum.jpg" alt="Scrum" />
+
+          <h4>Ventajas</h4>
+          <ul>
+            <li>Permite detectar y corregir errores rápidamente.</li>
+            <li>Fomenta la comunicación y el trabajo en equipo.</li>
+            <li>Entrega continua de resultados funcionales.</li>
+            <li>Mejora la satisfacción del cliente.</li>
+          </ul>
+
+          <h4>Desventajas</h4>
+          <ul>
+            <li>Requiere disciplina y compromiso diario.</li>
+            <li>Puede generar presión por los plazos de los sprints.</li>
+            <li>No es ideal para equipos grandes o sin coordinación.</li>
+            <li>Depende mucho del rol del Scrum Master.</li>
+          </ul>
+        </div>
+
+        <!-- KANBAN -->
+        <div class="kanban">
+          <h3>Kanban</h3>
+          <p>
+            Kanban es una técnica visual para gestionar tareas mediante un
+            tablero que muestra el flujo de trabajo. Permite ver fácilmente qué
+            se está haciendo, qué falta y qué ya está terminado.
+          </p>
+
+          <img src="../F/imagenes/KANBAN.png" alt="Kanban" />
+
+          <h4>Ventajas</h4>
+          <ul>
+            <li>Visualización clara del progreso y prioridades.</li>
+            <li>Evita sobrecargas al limitar tareas en progreso.</li>
+            <li>Fácil de implementar y mantener.</li>
+            <li>Promueve la mejora continua del proceso.</li>
+          </ul>
+
+          <h4>Desventajas</h4>
+          <ul>
+            <li>No define roles ni tiempos concretos.</li>
+            <li>Puede volverse desordenado sin control.</li>
+            <li>No siempre se adapta a proyectos complejos.</li>
+            <li>Requiere seguimiento constante para ser efectivo.</li>
+          </ul>
+        </div>
+
+        <!-- XP -->
+        <div class="xp">
+          <h3>Extreme Programming (XP)</h3>
+          <p>
+            XP se centra en mejorar la calidad del software y en responder
+            rápidamente a los cambios mediante prácticas técnicas como pruebas
+            automáticas, programación en pareja e integración continua.
+          </p>
+
+          <img src="../F/imagenes/metodologa-XP.jpg" alt="Extreme Programming" />
+
+          <h4>Ventajas</h4>
+          <ul>
+            <li>Alta calidad del código y menor tasa de errores.</li>
+            <li>Entrega rápida de versiones funcionales.</li>
+            <li>Mejor comunicación con el cliente.</li>
+            <li>Fomenta la mejora constante y el trabajo en equipo.</li>
+          </ul>
+
+          <h4>Desventajas</h4>
+          <ul>
+            <li>Difícil de aplicar en proyectos grandes o equipos nuevos.</li>
+            <li>Exige alta disciplina y participación constante.</li>
+            <li>Puede aumentar los costos por pruebas continuas.</li>
+            <li>No es ideal si el cliente no colabora activamente.</li>
+          </ul>
+        </div>
+      </section>
+
+
     </main>
     <footer>
       <p>&copy; 2025 Sistema de Gestión de Calidad</p>

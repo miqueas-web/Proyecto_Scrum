@@ -246,7 +246,7 @@
         </li>
       </ul>
       <section id="encuesta">
-        <h1>Encuesta de Preferencias Metodológicas</h1>
+        <h2>Encuesta de Preferencias Metodológicas</h2>
         <p>
           Responde las siguientes preguntas para obtener una recomendación de
           metodología:
@@ -301,43 +301,44 @@
       </section>
 
       <section>
-        <h1>Comparador de Metodologías</h1>
-        <p>Selecciona las dos metodologías que quieras comparar:</p>
+  <h2>Comparador de Metodologías</h2>
+  <p>Selecciona las dos metodologías que quieras comparar:</p>
 
-        <div class="selector-container">
-          <div class="select-box">
-            <label for="metodo1">Metodología 1:</label>
-            <select id="metodo1">
-              <option value="">--Selecciona--</option>
-              <option value="Cascada">Modelo en Cascada</option>
-              <option value="Incremental">
-                Modelo Incremental / Prototipos
-              </option>
-              <option value="Espiral">Modelo en Espiral</option>
-              <option value="Agiles">Metodologías Ágiles (Scrum / XP)</option>
-              <option value="DevOps">DevOps</option>
-            </select>
-          </div>
+  <div class="selector-container">
+    <div class="select-box">
+      <label for="metodo1">Metodología 1:</label>
+      <select id="metodo1">
+        <option value="">--Selecciona--</option>
+        <option value="Cascada">Modelo en Cascada</option>
+        <option value="Incremental">Modelo Incremental / Prototipos</option>
+        <option value="Espiral">Modelo en Espiral</option>
+        <option value="Agiles">Metodologías Ágiles (General)</option>
+        <option value="Scrum">Scrum</option>
+        <option value="XP">XP (Extreme Programming)</option>
+        <option value="DevOps">DevOps</option>
+      </select>
+    </div>
 
-          <div class="select-box">
-            <label for="metodo2">Metodología 2:</label>
-            <select id="metodo2">
-              <option value="">--Selecciona--</option>
-              <option value="Cascada">Modelo en Cascada</option>
-              <option value="Incremental">
-                Modelo Incremental / Prototipos
-              </option>
-              <option value="Espiral">Modelo en Espiral</option>
-              <option value="Agiles">Metodologías Ágiles (Scrum / XP)</option>
-              <option value="DevOps">DevOps</option>
-            </select>
-          </div>
+    <div class="select-box">
+      <label for="metodo2">Metodología 2:</label>
+      <select id="metodo2">
+        <option value="">--Selecciona--</option>
+        <option value="Cascada">Modelo en Cascada</option>
+        <option value="Incremental">Modelo Incremental / Prototipos</option>
+        <option value="Espiral">Modelo en Espiral</option>
+        <option value="Agiles">Metodologías Ágiles (General)</option>
+        <option value="Scrum">Scrum</option>
+        <option value="XP">XP (Extreme Programming)</option>
+        <option value="DevOps">DevOps</option>
+      </select>
+    </div>
 
-          <button id="btnComparar">Comparar</button>
-        </div>
+    <button id="btnComparar">Comparar</button>
+  </div>
 
-        <div id="tablaComparativa"></div>
-      </section>
+  <div id="tablaComparativa"></div>
+</section>
+
     </main>
 
     <script src="../F/js/funcionalidades.js"></script>

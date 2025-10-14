@@ -1,0 +1,6 @@
+img {
+  display: block; /* convierte la imagen en un bloque */
+  margin: 0 auto; /* centra horizontalmente */
+  max-width: 100%; /* evita que se salga del contenedor */
+  height: auto; /* mantiene la proporción */
+}

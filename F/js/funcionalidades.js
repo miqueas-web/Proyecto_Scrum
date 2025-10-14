@@ -38,6 +38,26 @@ const datos = {
     Riesgos: "Bajos, gracias a validación continua.",
     "Adecuado para": "Software que requiere rápida adaptación y colaboración.",
   },
+  Scrum: {
+    "Enfoque principal": "Iterativo e incremental basado en sprints.",
+    "Planificación inicial": "Se realiza al inicio de cada sprint.",
+    "Retroalimentación del cliente":
+      "Constante en reuniones y revisiones de sprint.",
+    "Gestión de cambios": "Altamente flexible, se adapta en cada iteración.",
+    "Entrega de valor": "Producto funcional al final de cada sprint.",
+    Riesgos: "Bajos, gracias a revisiones frecuentes.",
+    "Adecuado para": "Equipos colaborativos con metas cambiantes.",
+  },
+  XP: {
+    "Enfoque principal": "Mejora continua y calidad del código.",
+    "Planificación inicial": "Basada en historias de usuario cortas.",
+    "Retroalimentación del cliente":
+      "Diaria, con el cliente involucrado en todo momento.",
+    "Gestión de cambios": "Muy flexible, se ajusta en cada iteración.",
+    "Entrega de valor": "Constante, con versiones pequeñas y funcionales.",
+    Riesgos: "Bajos, por pruebas y revisiones continuas.",
+    "Adecuado para": "Proyectos donde la calidad del código es prioritaria.",
+  },
   DevOps: {
     "Enfoque principal":
       "Entrega continua, integración y despliegue constantes.",
